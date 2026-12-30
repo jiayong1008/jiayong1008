@@ -1,19 +1,19 @@
 # Hi, I'm Lim Jia Yong 👋
 
-**Builder. Founder. Software Engineer.**
+**Software Engineer Lead. AI automation.**
 
-I build AI-powered products and web applications — from zero to production. Currently running two startups, client work, and a product in stealth, all at once.
+I build full-stack products and AI automation, and lead small engineering teams in Malaysia (UTC+8). My team's systems serve 10,000+ students across 15+ branches.
 
 ---
 
-## 🚀 What I'm Building
+## 🚀 What I Work On
 
 | Project | What it is |
 | :--- | :--- |
-| [**TalentScreen AI**](https://talentscreen-ai.com/) | AI-powered virtual interviewer platform — co-founded, handles end-to-end screening |
-| [**Soft Lead Solutions**](https://softlead.net/) | My software agency — web builds, SEO, and AI integrations for SMEs |
-| **EduKids Web** | Multi-app educational & management platform |
-| **Ask Lah** | Hackathon project |
+| [**Context Router**](https://github.com/jiayong1008/context-router) | Open resource that gives AI coding agents lasting project context, set up through a guided interview |
+| [**Soft Lead Solutions**](https://softlead.net/) | Software Engineer Lead: production apps for a tuition group, built with Laravel, Filament, Livewire and Redis |
+| **Rizurf Realty** | Software Engineer Lead (part-time): microapps, AI automation and a 24/7 WhatsApp chatbot |
+| **TalentScreen AI** | Co-founded an AI interviewing platform, backed by a Cradle Fund CIP Spark grant (Dec 2024 – Dec 2026) |
 
 ---
 
@@ -26,67 +26,54 @@ I build AI-powered products and web applications — from zero to production. Cu
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logoColor=white)
 
-**AI & Integrations**
+**Backend & Infrastructure**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Anthropic_Claude-CC785C?style=flat&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-
-**CMS & Tools**
-
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+
+**AI**
+
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-CC785C?style=flat&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-1C3C3C?style=flat&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-CC785C?style=flat&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat&logoColor=white)
+
+**Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat&logo=sentry&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
+![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=flat&logo=airtable&logoColor=white)
 
 ---
 
-## 📊 GitHub & Coding Stats
+## 📊 GitHub Stats
 
 <p align="left">
   <img src="./profile/stats.svg" height="150" />
   <img src="./profile/top-langs.svg" height="150" />
 </p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=jiayong1008&hide_border=true&theme=default" height="150" />
-</p>
-
-**Coding stats (all-time)**
-
-<!--WAKATIME_ALLTIME:START-->
-| Metric | Value |
-| :--- | :--- |
-| Total time coded | 136 hrs 12 mins |
-| Current streak | 0 days |
-| Best day | 6 hrs 5 mins (2026-07-17) |
-
-
-<!--WAKATIME_ALLTIME:END-->
-
-**Currently building (last 30 days)**
-
-<!--WAKATIME:START-->
-| Project | Time |
-| :--- | :--- |
-| _no activity in the last 30 days_ | |
-<!--WAKATIME:END-->
-
-<sub>Source: WakaTime API · auto-updated daily via GitHub Action</sub>
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Science (Hons) in Information Technology** — First Class Honours, CGPA 3.87
+**Bachelor of Science (Hons) in Information Technology** — First Class Honours, CGPA 3.83. APU Valedictorian, 2025
 Asia Pacific University (APU), Malaysia
 
 ---
 
 ## 📫 Let's Connect
 
-[![Website](https://img.shields.io/badge/softlead.net-000000?style=flat&logo=About.me&logoColor=white)](https://softlead.net/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jia-yong-lim-b520681aa/)
+[![Website](https://img.shields.io/badge/limjiayong.softlead.net-000000?style=flat)](https://limjiayong.softlead.net/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lim-jia-yong/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jiayong1008)
