@@ -67,7 +67,7 @@ I build full-stack products and AI automation, and lead small engineering teams 
 
 ## 🎓 Education
 
-**Bachelor of Science (Hons) in Information Technology** — First Class Honours, CGPA 3.83. APU Valedictorian, 2025
+**Bachelor of Science (Hons) in Information Technology** — First Class Honours, CGPA 3.83. APU Valedictorian, 2025  
 Asia Pacific University (APU), Malaysia
 
 ---
